@@ -57,7 +57,7 @@ Set `ROLL_SEED` to the numeric part of your roll number, or edit the `SEED` fall
 PowerShell:
 
 ```powershell
-$env:ROLL_SEED="123"
+$env:ROLL_SEED="26008"
 ```
 
 Bash:
