@@ -1,4 +1,7 @@
-# CIFAR-10 Experiments Repository (Q1–Q4)
+# CSL7620 Machine Learning — Assignment 3
+
+
+**Sahil Sihag** · Roll number **M26MAC008** · Seed **26008** (all digits of the roll number, in order)
 
 A reproducible, modular implementation of the assignment experiments using CIFAR-10. All question scripts share the same dataset split, models, preprocessing, training utilities, metrics, plotting, checkpoint and output helpers.
 
@@ -60,7 +63,7 @@ $env:ROLL_SEED="123"
 Bash:
 
 ```bash
-export ROLL_SEED=123
+export ROLL_SEED=26008
 ```
 
 ## Check the repository before running
