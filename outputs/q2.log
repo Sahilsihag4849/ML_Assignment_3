@@ -1,0 +1,51 @@
+2026-11-27 03:15:17,191 | INFO | Q2 device=cpu seed=26008
+2026-11-27 03:15:19,761 | INFO | Parameter counts: {'MLP': 2657782, 'CNN': 2659402} (MLP width=702; CNN=2659402)
+2026-11-27 03:15:26,947 | INFO | clean/MLP/lr=0.0003 epoch 1/15 train=0.422 val=0.465
+2026-11-27 03:15:58,887 | INFO | clean/MLP/lr=0.0003 epoch 5/15 train=0.636 val=0.544
+2026-11-27 03:16:31,830 | INFO | clean/MLP/lr=0.0003 epoch 10/15 train=0.834 val=0.568
+2026-11-27 03:17:04,759 | INFO | clean/MLP/lr=0.0003 epoch 15/15 train=0.924 val=0.571
+2026-11-27 03:17:11,198 | INFO | clean/MLP/lr=0.001 epoch 1/15 train=0.412 val=0.460
+2026-11-27 03:17:43,830 | INFO | clean/MLP/lr=0.001 epoch 5/15 train=0.602 val=0.525
+2026-11-27 03:18:19,729 | INFO | clean/MLP/lr=0.001 epoch 10/15 train=0.834 val=0.544
+2026-11-27 03:18:55,515 | INFO | clean/MLP/lr=0.001 epoch 15/15 train=0.954 val=0.558
+2026-11-27 03:19:03,159 | INFO | clean/MLP/lr=0.003 epoch 1/15 train=0.377 val=0.411
+2026-11-27 03:19:29,579 | INFO | clean/MLP/lr=0.003 epoch 5/15 train=0.533 val=0.491
+2026-11-27 03:20:02,191 | INFO | clean/MLP/lr=0.003 epoch 10/15 train=0.687 val=0.528
+2026-11-27 03:20:37,622 | INFO | clean/MLP/lr=0.003 epoch 15/15 train=0.811 val=0.533
+2026-11-27 03:20:37,655 | INFO | Selected MLP LR=0.0003; sweep={'0.0003': {'final_val_acc': 0.5705999732017517, 'best_val_acc': 0.5712000131607056}, '0.001': {'final_val_acc': 0.5577999949455261, 'best_val_acc': 0.5587999820709229}, '0.003': {'final_val_acc': 0.5333999991416931, 'best_val_acc': 0.5335999727249146}}
+2026-11-27 03:23:27,409 | INFO | clean/CNN/lr=0.0003 epoch 1/15 train=0.577 val=0.678
+2026-11-27 03:34:11,061 | INFO | clean/CNN/lr=0.0003 epoch 5/15 train=0.878 val=0.810
+2026-11-27 03:48:16,546 | INFO | clean/CNN/lr=0.0003 epoch 10/15 train=0.997 val=0.834
+2026-11-27 04:01:55,505 | INFO | clean/CNN/lr=0.0003 epoch 15/15 train=1.000 val=0.843
+2026-11-27 04:04:36,626 | INFO | clean/CNN/lr=0.001 epoch 1/15 train=0.495 val=0.641
+2026-11-27 04:21:16,232 | INFO | clean/CNN/lr=0.001 epoch 5/15 train=0.860 val=0.813
+2026-11-27 04:34:27,517 | INFO | clean/CNN/lr=0.001 epoch 10/15 train=0.987 val=0.845
+2026-11-27 04:47:15,288 | INFO | clean/CNN/lr=0.001 epoch 15/15 train=1.000 val=0.860
+2026-11-27 04:49:46,253 | INFO | clean/CNN/lr=0.003 epoch 1/15 train=0.339 val=0.494
+2026-11-27 04:59:45,645 | INFO | clean/CNN/lr=0.003 epoch 5/15 train=0.793 val=0.763
+2026-11-27 05:12:11,874 | INFO | clean/CNN/lr=0.003 epoch 10/15 train=0.964 val=0.829
+2026-11-27 05:25:08,099 | INFO | clean/CNN/lr=0.003 epoch 15/15 train=1.000 val=0.848
+2026-11-27 05:25:08,146 | INFO | Selected CNN LR=0.001; sweep={'0.0003': {'final_val_acc': 0.8428000211715698, 'best_val_acc': 0.8432000279426575}, '0.001': {'final_val_acc': 0.8597999811172485, 'best_val_acc': 0.8611999750137329}, '0.003': {'final_val_acc': 0.847599983215332, 'best_val_acc': 0.847599983215332}}
+2026-11-27 05:25:15,661 | INFO | pixel-permuted/MLP/lr=0.0003 epoch 1/15 train=0.420 val=0.469
+2026-11-27 05:25:42,381 | INFO | pixel-permuted/MLP/lr=0.0003 epoch 5/15 train=0.634 val=0.546
+2026-11-27 05:26:16,144 | INFO | pixel-permuted/MLP/lr=0.0003 epoch 10/15 train=0.832 val=0.569
+2026-11-27 05:26:52,054 | INFO | pixel-permuted/MLP/lr=0.0003 epoch 15/15 train=0.922 val=0.573
+2026-11-27 05:29:45,857 | INFO | pixel-permuted/CNN/lr=0.001 epoch 1/15 train=0.261 val=0.266
+2026-11-27 05:40:48,456 | INFO | pixel-permuted/CNN/lr=0.001 epoch 5/15 train=0.531 val=0.492
+2026-11-27 05:54:28,215 | INFO | pixel-permuted/CNN/lr=0.001 epoch 10/15 train=0.868 val=0.517
+2026-11-27 06:07:46,079 | INFO | pixel-permuted/CNN/lr=0.001 epoch 15/15 train=0.997 val=0.518
+2026-11-27 06:07:57,231 | INFO | block-shuffled/MLP/lr=0.0003 epoch 1/15 train=0.262 val=0.293
+2026-11-27 06:08:34,857 | INFO | block-shuffled/MLP/lr=0.0003 epoch 5/15 train=0.324 val=0.329
+2026-11-27 06:09:23,509 | INFO | block-shuffled/MLP/lr=0.0003 epoch 10/15 train=0.355 val=0.353
+2026-11-27 06:10:08,174 | INFO | block-shuffled/MLP/lr=0.0003 epoch 15/15 train=0.372 val=0.369
+2026-11-27 06:13:06,580 | INFO | block-shuffled/CNN/lr=0.001 epoch 1/15 train=0.305 val=0.392
+2026-11-27 06:25:24,402 | INFO | block-shuffled/CNN/lr=0.001 epoch 5/15 train=0.582 val=0.482
+2026-11-27 06:39:25,932 | INFO | block-shuffled/CNN/lr=0.001 epoch 10/15 train=0.678 val=0.537
+2026-11-27 06:53:29,836 | INFO | block-shuffled/CNN/lr=0.001 epoch 15/15 train=0.731 val=0.700
+2026-11-27 06:53:30,407 | INFO | TEST | MLP | clean            | acc 0.5690 | NLL 1.434 | ECE 0.1549
+2026-11-27 06:53:48,193 | INFO | TEST | CNN | clean            | acc 0.8639 | NLL 0.596 | ECE 0.0788
+2026-11-27 06:53:48,505 | INFO | TEST | MLP | pixel-permuted   | acc 0.5659 | NLL 1.428 | ECE 0.1560
+2026-11-27 06:54:02,464 | INFO | TEST | CNN | pixel-permuted   | acc 0.5284 | NLL 2.507 | ECE 0.3046
+2026-11-27 06:54:02,710 | INFO | TEST | MLP | block-shuffled   | acc 0.3651 | NLL 1.746 | ECE 0.0176
+2026-11-27 06:54:17,088 | INFO | TEST | CNN | block-shuffled   | acc 0.6902 | NLL 0.878 | ECE 0.0283
+2026-11-27 06:55:32,790 | INFO | Q2 complete.

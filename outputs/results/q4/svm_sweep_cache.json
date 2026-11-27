@@ -1,0 +1,137 @@
+{
+  "linear_C0.01": {
+    "kernel": "linear",
+    "C": 0.01,
+    "train_acc": 0.604,
+    "val_acc": 0.5024,
+    "n_support_vectors": 8528,
+    "sv_fraction": 0.8528,
+    "fit_seconds": 20.366238832473755
+  },
+  "linear_C0.1": {
+    "kernel": "linear",
+    "C": 0.1,
+    "train_acc": 0.7276,
+    "val_acc": 0.519,
+    "n_support_vectors": 8098,
+    "sv_fraction": 0.8098,
+    "fit_seconds": 38.42382478713989
+  },
+  "linear_C1.0": {
+    "kernel": "linear",
+    "C": 1.0,
+    "train_acc": 0.8809,
+    "val_acc": 0.4982,
+    "n_support_vectors": 7775,
+    "sv_fraction": 0.7775,
+    "fit_seconds": 113.43129277229309
+  },
+  "linear_C10.0": {
+    "kernel": "linear",
+    "C": 10.0,
+    "train_acc": 0.98,
+    "val_acc": 0.4756,
+    "n_support_vectors": 7621,
+    "sv_fraction": 0.7621,
+    "fit_seconds": 377.66668009757996
+  },
+  "linear_C100.0": {
+    "kernel": "linear",
+    "C": 100.0,
+    "train_acc": 0.999,
+    "val_acc": 0.4728,
+    "n_support_vectors": 7593,
+    "sv_fraction": 0.7593,
+    "fit_seconds": 711.2739057540894
+  },
+  "rbf_C0.01": {
+    "kernel": "rbf",
+    "C": 0.01,
+    "train_acc": 0.3468,
+    "val_acc": 0.3202,
+    "n_support_vectors": 10000,
+    "sv_fraction": 1.0,
+    "fit_seconds": 42.753326654434204
+  },
+  "rbf_C0.1": {
+    "kernel": "rbf",
+    "C": 0.1,
+    "train_acc": 0.4747,
+    "val_acc": 0.431,
+    "n_support_vectors": 9818,
+    "sv_fraction": 0.9818,
+    "fit_seconds": 33.65611910820007
+  },
+  "rbf_C1.0": {
+    "kernel": "rbf",
+    "C": 1.0,
+    "train_acc": 0.7872,
+    "val_acc": 0.5346,
+    "n_support_vectors": 9355,
+    "sv_fraction": 0.9355,
+    "fit_seconds": 27.39343762397766
+  },
+  "rbf_C10.0": {
+    "kernel": "rbf",
+    "C": 10.0,
+    "train_acc": 0.9913,
+    "val_acc": 0.5396,
+    "n_support_vectors": 9441,
+    "sv_fraction": 0.9441,
+    "fit_seconds": 30.83639931678772
+  },
+  "rbf_C100.0": {
+    "kernel": "rbf",
+    "C": 100.0,
+    "train_acc": 1.0,
+    "val_acc": 0.5314,
+    "n_support_vectors": 9460,
+    "sv_fraction": 0.946,
+    "fit_seconds": 31.264856338500977
+  },
+  "poly3_C0.01": {
+    "kernel": "poly3",
+    "C": 0.01,
+    "train_acc": 0.4779,
+    "val_acc": 0.432,
+    "n_support_vectors": 9751,
+    "sv_fraction": 0.9751,
+    "fit_seconds": 35.772557735443115
+  },
+  "poly3_C0.1": {
+    "kernel": "poly3",
+    "C": 0.1,
+    "train_acc": 0.6964,
+    "val_acc": 0.5198,
+    "n_support_vectors": 9214,
+    "sv_fraction": 0.9214,
+    "fit_seconds": 24.575334787368774
+  },
+  "poly3_C1.0": {
+    "kernel": "poly3",
+    "C": 1.0,
+    "train_acc": 0.9416,
+    "val_acc": 0.5352,
+    "n_support_vectors": 8849,
+    "sv_fraction": 0.8849,
+    "fit_seconds": 22.19221520423889
+  },
+  "poly3_C10.0": {
+    "kernel": "poly3",
+    "C": 10.0,
+    "train_acc": 0.9985,
+    "val_acc": 0.5102,
+    "n_support_vectors": 8754,
+    "sv_fraction": 0.8754,
+    "fit_seconds": 22.3044490814209
+  },
+  "poly3_C100.0": {
+    "kernel": "poly3",
+    "C": 100.0,
+    "train_acc": 1.0,
+    "val_acc": 0.511,
+    "n_support_vectors": 8752,
+    "sv_fraction": 0.8752,
+    "fit_seconds": 23.500755786895752
+  }
+}

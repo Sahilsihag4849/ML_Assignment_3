@@ -1,0 +1,37 @@
+2026-11-27 07:27:45,283 | INFO | Q4 seed=26008
+2026-11-27 07:27:58,830 | INFO | Features from Q3 AE z=1024, dim=1024
+2026-11-27 07:27:59,004 | INFO | SVM subset=10000 class counts=[1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000]
+2026-11-27 07:27:59,004 | INFO | Q4(a): kernel x C sweep
+2026-11-27 07:28:57,617 | INFO | linear C=0.01 train=0.604 val=0.502 SV=85.28% time=20.4s
+2026-11-27 07:30:11,219 | INFO | linear C=0.1 train=0.728 val=0.519 SV=80.98% time=38.4s
+2026-11-27 07:32:38,849 | INFO | linear C=1 train=0.881 val=0.498 SV=77.75% time=113.4s
+2026-11-27 07:39:29,027 | INFO | linear C=10 train=0.980 val=0.476 SV=76.21% time=377.7s
+2026-11-27 07:51:52,682 | INFO | linear C=100 train=0.999 val=0.473 SV=75.93% time=711.3s
+2026-11-27 07:53:58,941 | INFO | rbf C=0.01 train=0.347 val=0.320 SV=100.00% time=42.8s
+2026-11-27 07:55:54,852 | INFO | rbf C=0.1 train=0.475 val=0.431 SV=98.18% time=33.7s
+2026-11-27 07:57:40,107 | INFO | rbf C=1 train=0.787 val=0.535 SV=93.55% time=27.4s
+2026-11-27 07:59:29,379 | INFO | rbf C=10 train=0.991 val=0.540 SV=94.41% time=30.8s
+2026-11-27 08:01:21,110 | INFO | rbf C=100 train=1.000 val=0.531 SV=94.60% time=31.3s
+2026-11-27 08:02:40,749 | INFO | poly3 C=0.01 train=0.478 val=0.432 SV=97.51% time=35.8s
+2026-11-27 08:03:45,531 | INFO | poly3 C=0.1 train=0.696 val=0.520 SV=92.14% time=24.6s
+2026-11-27 08:04:48,931 | INFO | poly3 C=1 train=0.942 val=0.535 SV=88.49% time=22.2s
+2026-11-27 08:05:50,108 | INFO | poly3 C=10 train=0.999 val=0.510 SV=87.54% time=22.3s
+2026-11-27 08:06:52,170 | INFO | poly3 C=100 train=1.000 val=0.511 SV=87.52% time=23.5s
+2026-11-27 08:06:52,170 | INFO | Selected SVM rbf C=10
+2026-11-27 08:10:07,984 | INFO | Hard pair ['cat', 'dog'] errors 199+243 OvO 0.649 separation 0.130
+2026-11-27 08:10:08,898 | INFO | Hard pair ['automobile', 'truck'] errors 159+201 OvO 0.760 separation 0.193
+2026-11-27 08:10:09,682 | INFO | Hard pair ['bird', 'deer'] errors 112+146 OvO 0.722 separation 0.149
+2026-11-27 08:10:23,705 | INFO | kmeans k=5 silhouette=0.0321
+2026-11-27 08:10:37,114 | INFO | kmeans k=8 silhouette=0.0190
+2026-11-27 08:10:52,554 | INFO | kmeans k=10 silhouette=0.0197
+2026-11-27 08:11:06,656 | INFO | kmeans k=12 silhouette=0.0072
+2026-11-27 08:11:23,333 | INFO | kmeans k=15 silhouette=0.0031
+2026-11-27 08:11:45,446 | INFO | kmeans k=20 silhouette=0.0003
+2026-11-27 08:11:54,751 | INFO | gmm_diag k=5 silhouette=-0.0328
+2026-11-27 08:12:17,038 | INFO | gmm_diag k=8 silhouette=-0.0677
+2026-11-27 08:12:36,487 | INFO | gmm_diag k=10 silhouette=-0.0692
+2026-11-27 08:13:00,012 | INFO | gmm_diag k=12 silhouette=-0.0737
+2026-11-27 08:13:17,996 | INFO | gmm_diag k=15 silhouette=-0.0820
+2026-11-27 08:13:51,666 | INFO | gmm_diag k=20 silhouette=-0.0961
+2026-11-27 08:14:00,570 | INFO | Cluster test ARI 0.0477 NMI 0.0788; selected kmeans k=5
+2026-11-27 08:14:00,584 | INFO | Q4 complete

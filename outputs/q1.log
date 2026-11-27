@@ -1,0 +1,113 @@
+2026-11-26 22:25:12,041 | INFO | device=cpu, seed=26008
+2026-11-26 22:48:02,498 | INFO | ======================================================================
+Q1(a): MLP vs MLP+aug vs CNN at matched parameter count
+======================================================================
+2026-11-26 22:48:02,535 | INFO | --- MLP: 2,657,782 parameters ---
+2026-11-26 22:48:09,687 | INFO | MLP epoch 1/30 train=0.412 val=0.460
+2026-11-26 22:48:37,705 | INFO | MLP epoch 5/30 train=0.595 val=0.507
+2026-11-26 22:49:14,235 | INFO | MLP epoch 10/30 train=0.759 val=0.529
+2026-11-26 22:49:51,296 | INFO | MLP epoch 15/30 train=0.905 val=0.540
+2026-11-26 22:50:29,942 | INFO | MLP epoch 20/30 train=0.980 val=0.546
+2026-11-26 22:51:07,612 | INFO | MLP epoch 25/30 train=0.997 val=0.551
+2026-11-26 22:51:45,352 | INFO | MLP epoch 30/30 train=0.999 val=0.553
+2026-11-26 22:51:46,872 | INFO | MLP: train(eval) 0.9994 | val 0.5532 | test 0.5496
+2026-11-26 22:51:46,926 | INFO | --- MLP + translation aug: 2,657,782 parameters ---
+2026-11-26 22:51:56,224 | INFO | MLP + translation aug epoch 1/30 train=0.359 val=0.438
+2026-11-26 22:52:35,205 | INFO | MLP + translation aug epoch 5/30 train=0.464 val=0.485
+2026-11-26 22:53:21,781 | INFO | MLP + translation aug epoch 10/30 train=0.505 val=0.537
+2026-11-26 22:54:10,998 | INFO | MLP + translation aug epoch 15/30 train=0.539 val=0.557
+2026-11-26 22:54:58,561 | INFO | MLP + translation aug epoch 20/30 train=0.569 val=0.578
+2026-11-26 22:55:44,882 | INFO | MLP + translation aug epoch 25/30 train=0.596 val=0.594
+2026-11-26 22:56:32,751 | INFO | MLP + translation aug epoch 30/30 train=0.606 val=0.597
+2026-11-26 22:56:34,388 | INFO | MLP + translation aug: train(eval) 0.6501 | val 0.5970 | test 0.5925
+2026-11-26 22:56:34,428 | INFO | --- CNN: 2,659,402 parameters ---
+2026-11-26 23:00:09,101 | INFO | CNN epoch 1/30 train=0.495 val=0.641
+2026-11-26 23:14:18,209 | INFO | CNN epoch 5/30 train=0.856 val=0.786
+2026-11-26 23:31:58,157 | INFO | CNN epoch 10/30 train=0.966 val=0.834
+2026-11-26 23:50:39,808 | INFO | CNN epoch 15/30 train=0.999 val=0.855
+2026-11-27 00:09:38,831 | INFO | CNN epoch 20/30 train=1.000 val=0.864
+2026-11-27 00:28:20,989 | INFO | CNN epoch 25/30 train=1.000 val=0.863
+2026-11-27 00:46:20,250 | INFO | CNN epoch 30/30 train=1.000 val=0.863
+2026-11-27 00:47:57,924 | INFO | CNN: train(eval) 1.0000 | val 0.8634 | test 0.8652
+2026-11-27 00:47:58,541 | INFO | ======================================================================
+Q1(b): memorisation with 40% label noise
+======================================================================
+2026-11-27 00:47:58,549 | INFO | corrupted labels: 18000 / 45000
+2026-11-27 00:48:36,761 | INFO | noisy labels (40%) epoch 1/150 train=0.244 val=0.401
+2026-11-27 00:50:57,862 | INFO | noisy labels (40%) epoch 5/150 train=0.344 val=0.439
+2026-11-27 00:53:32,853 | INFO | noisy labels (40%) epoch 10/150 train=0.486 val=0.416
+2026-11-27 00:55:56,298 | INFO | noisy labels (40%) epoch 15/150 train=0.682 val=0.371
+2026-11-27 00:58:32,739 | INFO | noisy labels (40%) epoch 20/150 train=0.787 val=0.373
+2026-11-27 01:01:12,980 | INFO | noisy labels (40%) epoch 25/150 train=0.837 val=0.362
+2026-11-27 01:03:46,770 | INFO | noisy labels (40%) epoch 30/150 train=0.861 val=0.359
+2026-11-27 01:06:08,634 | INFO | noisy labels (40%) epoch 35/150 train=0.889 val=0.342
+2026-11-27 01:08:32,379 | INFO | noisy labels (40%) epoch 40/150 train=0.901 val=0.359
+2026-11-27 01:10:55,860 | INFO | noisy labels (40%) epoch 45/150 train=0.909 val=0.361
+2026-11-27 01:13:20,776 | INFO | noisy labels (40%) epoch 50/150 train=0.915 val=0.343
+2026-11-27 01:15:50,686 | INFO | noisy labels (40%) epoch 55/150 train=0.929 val=0.357
+2026-11-27 01:18:26,382 | INFO | noisy labels (40%) epoch 60/150 train=0.925 val=0.354
+2026-11-27 01:20:57,008 | INFO | noisy labels (40%) epoch 65/150 train=0.937 val=0.345
+2026-11-27 01:23:21,901 | INFO | noisy labels (40%) epoch 70/150 train=0.933 val=0.355
+2026-11-27 01:25:46,218 | INFO | noisy labels (40%) epoch 75/150 train=0.942 val=0.352
+2026-11-27 01:28:06,214 | INFO | noisy labels (40%) epoch 80/150 train=0.944 val=0.349
+2026-11-27 01:30:26,224 | INFO | noisy labels (40%) epoch 85/150 train=0.939 val=0.347
+2026-11-27 01:32:50,106 | INFO | noisy labels (40%) epoch 90/150 train=0.951 val=0.351
+2026-11-27 01:35:14,445 | INFO | noisy labels (40%) epoch 95/150 train=0.943 val=0.358
+2026-11-27 01:37:38,954 | INFO | noisy labels (40%) epoch 100/150 train=0.950 val=0.360
+2026-11-27 01:40:03,143 | INFO | noisy labels (40%) epoch 105/150 train=0.958 val=0.350
+2026-11-27 01:42:25,480 | INFO | noisy labels (40%) epoch 110/150 train=0.953 val=0.348
+2026-11-27 01:44:49,229 | INFO | noisy labels (40%) epoch 115/150 train=0.956 val=0.346
+2026-11-27 01:47:13,049 | INFO | noisy labels (40%) epoch 120/150 train=0.956 val=0.350
+2026-11-27 01:49:37,325 | INFO | noisy labels (40%) epoch 125/150 train=0.956 val=0.335
+2026-11-27 01:52:01,890 | INFO | noisy labels (40%) epoch 130/150 train=0.958 val=0.349
+2026-11-27 01:54:27,590 | INFO | noisy labels (40%) epoch 135/150 train=0.964 val=0.348
+2026-11-27 01:56:49,086 | INFO | noisy labels (40%) epoch 140/150 train=0.958 val=0.349
+2026-11-27 01:59:10,864 | INFO | noisy labels (40%) epoch 145/150 train=0.966 val=0.352
+2026-11-27 02:01:32,951 | INFO | noisy labels (40%) epoch 150/150 train=0.967 val=0.351
+2026-11-27 02:01:34,330 | INFO | noisy labels (40%): best val 0.4508 @ epoch 6 | test(final) 0.3548 | test(best-val epoch) 0.4575
+2026-11-27 02:02:02,971 | INFO | clean labels (control) epoch 1/150 train=0.418 val=0.468
+2026-11-27 02:03:56,792 | INFO | clean labels (control) epoch 5/150 train=0.620 val=0.535
+2026-11-27 02:06:17,737 | INFO | clean labels (control) epoch 10/150 train=0.805 val=0.537
+2026-11-27 02:08:37,477 | INFO | clean labels (control) epoch 15/150 train=0.900 val=0.539
+2026-11-27 02:10:56,302 | INFO | clean labels (control) epoch 20/150 train=0.936 val=0.537
+2026-11-27 02:13:43,333 | INFO | clean labels (control) epoch 25/150 train=0.951 val=0.530
+2026-11-27 02:16:23,166 | INFO | clean labels (control) epoch 30/150 train=0.953 val=0.533
+2026-11-27 02:18:48,309 | INFO | clean labels (control) epoch 35/150 train=0.954 val=0.526
+2026-11-27 02:21:11,970 | INFO | clean labels (control) epoch 40/150 train=0.967 val=0.534
+2026-11-27 02:23:36,522 | INFO | clean labels (control) epoch 45/150 train=0.961 val=0.530
+2026-11-27 02:26:01,166 | INFO | clean labels (control) epoch 50/150 train=0.969 val=0.527
+2026-11-27 02:28:21,508 | INFO | clean labels (control) epoch 55/150 train=0.974 val=0.534
+2026-11-27 02:30:44,002 | INFO | clean labels (control) epoch 60/150 train=0.978 val=0.525
+2026-11-27 02:33:05,419 | INFO | clean labels (control) epoch 65/150 train=0.977 val=0.534
+2026-11-27 02:35:27,084 | INFO | clean labels (control) epoch 70/150 train=0.976 val=0.521
+2026-11-27 02:37:48,542 | INFO | clean labels (control) epoch 75/150 train=0.975 val=0.536
+2026-11-27 02:40:12,259 | INFO | clean labels (control) epoch 80/150 train=0.973 val=0.531
+2026-11-27 02:42:34,130 | INFO | clean labels (control) epoch 85/150 train=0.977 val=0.532
+2026-11-27 02:44:57,101 | INFO | clean labels (control) epoch 90/150 train=0.977 val=0.532
+2026-11-27 02:47:24,317 | INFO | clean labels (control) epoch 95/150 train=0.981 val=0.530
+2026-11-27 02:50:08,303 | INFO | clean labels (control) epoch 100/150 train=0.981 val=0.540
+2026-11-27 02:52:49,181 | INFO | clean labels (control) epoch 105/150 train=0.985 val=0.535
+2026-11-27 02:55:25,922 | INFO | clean labels (control) epoch 110/150 train=0.980 val=0.534
+2026-11-27 02:58:02,982 | INFO | clean labels (control) epoch 115/150 train=0.980 val=0.544
+2026-11-27 03:00:40,574 | INFO | clean labels (control) epoch 120/150 train=0.982 val=0.529
+2026-11-27 03:03:14,954 | INFO | clean labels (control) epoch 125/150 train=0.980 val=0.525
+2026-11-27 03:05:37,881 | INFO | clean labels (control) epoch 130/150 train=0.983 val=0.541
+2026-11-27 03:07:58,699 | INFO | clean labels (control) epoch 135/150 train=0.986 val=0.539
+2026-11-27 03:10:17,554 | INFO | clean labels (control) epoch 140/150 train=0.983 val=0.533
+2026-11-27 03:12:37,049 | INFO | clean labels (control) epoch 145/150 train=0.986 val=0.539
+2026-11-27 03:14:57,659 | INFO | clean labels (control) epoch 150/150 train=0.983 val=0.533
+2026-11-27 03:14:58,938 | INFO | clean labels (control): best val 0.5456 @ epoch 137 | test(final) 0.5367 | test(best-val epoch) 0.5423
+2026-11-27 03:14:58,947 | INFO | memorisation analysis: {'peak_val_epoch': 6, 'peak_val_acc': 0.45080000162124634, 'final_val_acc': 0.3508000075817108, 'memorisation_at_peak': 0.12822222709655762, 'clean_fit_at_peak': 0.5861111283302307, 'first_epoch_memorisation_25pct': 9, 'first_epoch_memorisation_50pct': 13, 'first_epoch_memorisation_90pct': 53}
+2026-11-27 03:14:58,947 | INFO |   epoch=1 | val_acc=0.401 | clean_subset_acc=0.423 | noisy_fit_wrong_label=0.077 | noisy_true_label_acc=0.393 | clean_loss=1.812 | noisy_loss=2.503
+2026-11-27 03:14:58,947 | INFO |   epoch=3 | val_acc=0.432 | clean_subset_acc=0.493 | noisy_fit_wrong_label=0.084 | noisy_true_label_acc=0.426 | clean_loss=1.618 | noisy_loss=2.540
+2026-11-27 03:14:58,948 | INFO |   epoch=5 | val_acc=0.439 | clean_subset_acc=0.552 | noisy_fit_wrong_label=0.109 | noisy_true_label_acc=0.417 | clean_loss=1.480 | noisy_loss=2.470
+2026-11-27 03:14:58,948 | INFO |   epoch=6 | val_acc=0.451 | clean_subset_acc=0.586 | noisy_fit_wrong_label=0.128 | noisy_true_label_acc=0.423 | clean_loss=1.380 | noisy_loss=2.430
+2026-11-27 03:14:58,948 | INFO |   epoch=10 | val_acc=0.416 | clean_subset_acc=0.697 | noisy_fit_wrong_label=0.315 | noisy_true_label_acc=0.294 | clean_loss=1.015 | noisy_loss=1.930
+2026-11-27 03:14:58,948 | INFO |   epoch=20 | val_acc=0.373 | clean_subset_acc=0.874 | noisy_fit_wrong_label=0.727 | noisy_true_label_acc=0.100 | clean_loss=0.401 | noisy_loss=0.784
+2026-11-27 03:14:58,948 | INFO |   epoch=40 | val_acc=0.359 | clean_subset_acc=0.947 | noisy_fit_wrong_label=0.881 | noisy_true_label_acc=0.039 | clean_loss=0.163 | noisy_loss=0.329
+2026-11-27 03:14:58,948 | INFO |   epoch=60 | val_acc=0.354 | clean_subset_acc=0.951 | noisy_fit_wrong_label=0.902 | noisy_true_label_acc=0.030 | clean_loss=0.149 | noisy_loss=0.291
+2026-11-27 03:14:58,948 | INFO |   epoch=80 | val_acc=0.349 | clean_subset_acc=0.969 | noisy_fit_wrong_label=0.939 | noisy_true_label_acc=0.017 | clean_loss=0.094 | noisy_loss=0.181
+2026-11-27 03:14:58,948 | INFO |   epoch=100 | val_acc=0.360 | clean_subset_acc=0.970 | noisy_fit_wrong_label=0.939 | noisy_true_label_acc=0.018 | clean_loss=0.094 | noisy_loss=0.185
+2026-11-27 03:14:58,949 | INFO |   epoch=125 | val_acc=0.335 | clean_subset_acc=0.961 | noisy_fit_wrong_label=0.941 | noisy_true_label_acc=0.012 | clean_loss=0.134 | noisy_loss=0.193
+2026-11-27 03:14:58,949 | INFO |   epoch=150 | val_acc=0.351 | clean_subset_acc=0.980 | noisy_fit_wrong_label=0.955 | noisy_true_label_acc=0.012 | clean_loss=0.069 | noisy_loss=0.140
+2026-11-27 03:14:59,667 | INFO | Q1 done.
